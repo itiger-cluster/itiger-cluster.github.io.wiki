@@ -1,1 +1,1 @@
-Welcome to the itiger-cluster.github.io wiki!
+Welcome to the iTiger Wiki.
