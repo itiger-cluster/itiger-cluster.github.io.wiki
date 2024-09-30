@@ -1,4 +1,4 @@
-
+## Note - We used UofM's BigBlue cluster for this tutorial. Steps are similar to iTiger.
 ## Completing the Form
 
 Hello, and thank you for your interest in iTiger! To begin the process of gaining access to the iTiger HPC, you must begin with filling out the form found on the [requests page](https://itiger-cluster.github.io/requests/). Note that the form is different for internal and external users (in this case, "internal" means you are affiliated with the University of Memphis and "external" means you are not affiliated).
@@ -49,13 +49,7 @@ In addition, X2Go works on both MacOS and Windows. Here is how to connect to the
 <li>Session Type: XFCE</li>
 </ul>
 
-In both cases, after you entered in your valid login information, you should see the words <strong>BIG BLUE</strong> printed onto your terminal:
-
-<br/>
-
-![Big Blue on Terminal](https://itiger-cluster.github.io/assets/img/terminal.png)
-
-<br/>
+In both cases, after you entered in your valid login information, you should be logged into the terminal!
 
 You have now learned how to connect to the HPC!
 
