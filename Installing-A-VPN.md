@@ -1,0 +1,10 @@
+
+<strong>Obtaining a VPN connection to the University of Memphis is relatively simple. Here's how:</strong>
+
+
+First, you must obtain a VPN client. The University of Memphis primarily uses Anyconnect VPN as its VPN client of choice, so head to this website in order to install the software. Make sure you download the software that corresponds to your computer's operating system (Mac, Windows, Linux, etc.).
+
+The University of Memphis has various [how-to videos](https://www.memphis.edu/umtech/solutions/movies/vpn.php) regarding installing VPNs on a variety of devices, including mobile. 
+
+
+For more information regarding VPNs, you can contact the University of Memphis Service desk at 901.678.8888. If you have a UofM account, you may also send a [service request](https://memphis.topdesk.net/tas/public/ssp/content/serviceflow?unid=208655c84d544ce68361714f1b34ab4c).
