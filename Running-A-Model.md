@@ -41,8 +41,8 @@ pip install transformers==4.35.0 evaluate==0.4.1 datasets
 
 ### Running a Task:
 
-Below are instructions to run a text classification class using a public dataset on <a href="https://huggingface.co/">Huggingface</a>:
-
+Below are instructions to run a text classification class using a public dataset on <a href="https://huggingface.co/">Huggingface</a>: 
+We download the classification python code <a href="https://github.com/huggingface/transformers/blob/main/examples/pytorch/text-classification/run_classification.py">here</a>:
 ## Preparing a SLURM submission script
 ```
 #!/bin/bash
