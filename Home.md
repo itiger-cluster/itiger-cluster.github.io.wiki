@@ -1,4 +1,7 @@
-# Welcome to the iTiger Wiki!
+<h1 align="center">
+Welcome to the iTiger Wiki!
+</p>
+
 <p align="center">
 <img src="https://itiger-cluster.github.io/assets/img/itiger-mascot-480.webp">
 </p>
