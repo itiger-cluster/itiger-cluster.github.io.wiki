@@ -34,6 +34,7 @@ From then, you'll see a new terminal window open up. When it says `login as:`, p
 <br/>
  <strong>For Linux and MacOS:</strong>
  You can gain access by logging in with "ssh" via the terminal or shell:
+
 ```` markdown
 ssh [username]@hpclogin.memphis.edu
 ````
