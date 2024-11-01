@@ -1,4 +1,4 @@
-****Note: Tutorial Uses BigBlue Cluster. Instructions are also applicable for iTiger!****
+
 
 ## What are SSH Keys?
 
@@ -73,7 +73,7 @@ Now, to generate your public key, simply copy the text and paste it all into a t
 ## Transferring the Public Key to the HPC
 
 <h3><strong> Mac & Linux Users </strong></h3>
-The following step is rather simple--in your terminal, type in `ssh-copy-id -i /path/to/id_rsa.pub username@bigblue.memphis.edu`
+The following step is rather simple--in your terminal, type in `ssh-copy-id -i /path/to/id_rsa.pub username@itiger.memphis.edu`
 <br/>
 Replace `/path/to/id_rsa.pub` with the actual directory/directions to your public key. In addition, replace `username` with your username.
 
@@ -99,4 +99,4 @@ Open up a notepad/code editor of your choice. Now, you'll see a block of text wi
 
 With that, you should now be able to login to the HPC without a password, thanks to your ssh key!
 
-<strong>*Note that as a Windows User, you can login passwordless with SSH Keys only through your terminal at this moment. To login with your SSH Key, open your terminal and enter in `ssh username@bigblue.memphis.edu`, with the `username` replaced with your specific username.</strong>
+<strong>*Note that as a Windows User, you can login passwordless with SSH Keys only through your terminal at this moment. To login with your SSH Key, open your terminal and enter in `ssh username@itiger.memphis.edu`, with the `username` replaced with your specific username.</strong>
