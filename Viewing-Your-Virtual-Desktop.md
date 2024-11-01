@@ -4,7 +4,7 @@
 
 To be able to view your virtual desktop on the HPC, install [X2go]("https://wiki.x2go.org/doku.php") and choose the version for your computer's operating system.
 
-Once you open X2go, you should see the below. For "host", enter in "bigblue.memphis.edu". Change the bottom left option from `KDE` to `XFCE`. 
+Once you open X2go, you should see the below. For "host", enter in "itiger.memphis.edu". Change the bottom left option from `KDE` to `XFCE`. 
 
 <p align="center">
 <img src="https://itiger-cluster.github.io/assets/img/x2go-1400.webp">
