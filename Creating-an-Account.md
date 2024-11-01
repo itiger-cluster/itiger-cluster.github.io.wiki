@@ -25,7 +25,7 @@ Once you have recieved an email from IT, your next steps are to set up your devi
 
 ![PuTTY details](https://itiger-cluster.github.io/assets/img/configuration.png)
 
-For the entry titled `Host Name`, enter `bigblue.memphis.edu`. Keep the other options as default, and click on `Open`.
+For the entry titled `Host Name`, enter `itiger.memphis.edu`. Keep the other options as default, and click on `Open`.
 
 <br/>
 
@@ -35,11 +35,8 @@ From then, you'll see a new terminal window open up. When it says `login as:`, p
  <strong>For Linux and MacOS:</strong>
  You can gain access by logging in with "ssh" via the terminal or shell:
 
-````markdown
-ssh [username]@hpclogin.memphis.edu
-````
 ```` markdown
-ssh [username]@bigblue.memphis.edu
+ssh [username]@itiger.memphis.edu
 ````
 In addition, X2Go works on both MacOS and Windows. Here is how to connect to the HPC:
 <ul>
