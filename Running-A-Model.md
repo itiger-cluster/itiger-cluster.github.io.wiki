@@ -1,7 +1,6 @@
 ## Environment Setup
 
-### Install Conda in the `/project` Directory
-
+### Install Conda 
 
 1. We recommend using **Miniconda** for a lightweight and efficient Python environment setup. To install Miniconda3 in the `/project` directory (recommended to avoid the 20 GB storage limitations in `/home`), run the following commands:
 
