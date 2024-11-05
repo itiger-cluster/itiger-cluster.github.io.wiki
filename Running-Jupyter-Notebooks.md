@@ -9,7 +9,7 @@ Jupyter Notebooks are often used in computational research and data science proj
 
 Creating a virtual environment before running a jupyter-notebook instance is recommended for module cleanliness--in addition, it is very simple to create one!
 
-In the terminal, type `python -m venv [your desired directory]. The picture below shows an example directory you could try:
+In the terminal, type `python -m venv [your desired directory].` The picture below shows an example directory you could try:
 
 <p align="center">
 <img src="https://itiger-cluster.github.io/assets/img/create_venv-1400.webp">
