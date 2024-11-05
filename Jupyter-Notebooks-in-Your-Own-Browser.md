@@ -12,9 +12,8 @@ Before moving on, make sure you have read the previous tutorial on setting up th
 #!/bin/bash
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=10G
-#SBATCH --time=1-00:00:00
 #SBATCH --gres=gpu:1
-#SBATCH --partition=agpuq
+#SBATCH --partition=bigTiger
 
 #module load nvhpc/23.11
 #module load cuda/12.3
