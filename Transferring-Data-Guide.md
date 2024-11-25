@@ -1,4 +1,4 @@
-#### If you're able to connect to iTiger, you will need to know how to transfer your files between your filesystem on the HPC and your personal devices. Here's how:
+If you're able to connect to iTiger, you will need to know how to transfer your files between your filesystem on the HPC and your personal devices. Here's how:
 
 ### For Windows Users:
 
