@@ -3,7 +3,7 @@ Welcome to the iTiger Wiki!
 </p>
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/itiger-mascot-480.webp">
+<img src="https://itiger-cluster.github.io/assets/img/itiger-mascot.png?58ba513c4f35adb70ca5b46133a4f123">
 </p>
 
 <p align="center">
