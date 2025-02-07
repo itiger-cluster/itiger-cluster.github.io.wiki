@@ -18,7 +18,7 @@ You should see your local filesystem on the left, and your filesystem on the HPC
 
 ### Introduction
 
-X2Go is a powerful remote desktop solution that allows you to connect to remote systems securely. This tutorial will guide you through the process of using X2Go to establish an SFTP (SSH File Transfer Protocol) connection to the University of Memphis HPC (High-Performance Computing) system.
+X2Go is a powerful remote desktop solution that allows you to connect to remote systems securely. This tutorial will guide you through the process of using X2Go to establish an SFTP (SSH File Transfer Protocol) connection to the iTiger system.
 
 ### Prerequisites
 
