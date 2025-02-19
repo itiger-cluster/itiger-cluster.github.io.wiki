@@ -14,6 +14,7 @@ For the entry titled `Host Name`, enter `itiger.memphis.edu`. For 'Username', pu
 You should see your local filesystem on the left, and your filesystem on the HPC on the right. 
 
 <br/>
+
 ## Using X2Go for SFTP Connection to HPC (Linux/Mac Users)
 
 ### Introduction
