@@ -41,7 +41,7 @@ To create a public key pair with PuTTy, first open the PuTTy key generator appli
 Once you click on the application, you should be seeing this:
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/keygen-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/keygen.png">
 </p>
 
 <br/>
@@ -50,7 +50,7 @@ To generate your keys, simply click on the "Generate" button. If the bar isn't p
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/keygen2-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/keygen2.png">
 </p>
 
 <br/>
@@ -60,7 +60,7 @@ To generate your keys, simply click on the "Generate" button. If the bar isn't p
 Now, click on the highlighted "Conversions" tab and click "Export OpenSSH key". This generates your private key. It is recommended to store your key in a safe directory, particularly in the default directory mentioned in the other examples in this section:
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/keygen3-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/keygen3.png">
 </p>
 
 <br/>
@@ -83,14 +83,14 @@ Now that you have copied your public key information, you can open up WinSCP and
 <br/>
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/keygen4-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/keygen4.png">
 </p>
 
 <br/>
 <hr/>
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/keygen5-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/keygen5.png">
 </p>
 
 <br/>
