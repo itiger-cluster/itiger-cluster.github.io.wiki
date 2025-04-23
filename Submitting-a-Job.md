@@ -8,7 +8,7 @@ To start, open up an IDE of your choice and write code that will output "Hello W
 print("Hello World")
 ```
 
-Next, upload your file onto the HPC. Depending on your system/OS, you may have to follow different steps to put your file onto the HPC. For that, follow this <a href="https://itiger-cluster.github.io//blog/2024/images/">tutorial.</a>
+Next, upload your file onto the HPC. Depending on your system/OS, you may have to follow different steps to put your file onto the HPC. For that, follow this <a href="https://github.com/itiger-cluster/itiger-cluster.github.io/wiki/Transferring-Data-Guide">tutorial.</a>
 
 
 
@@ -34,7 +34,7 @@ python animal.py
 After we include the right instructions into our BASH file, we are now able to upload/add it to our home directory of the HPC (<a href="https://itiger-cluster.github.io/blog/2024/images/">link for how to transfer files to the HPC</a> and use the command `sbatch` to begin the job. Once the job has submitted and finished, you should recieve an output file within your directory--this contains the "hello world" output you'd typically see on your terminal: 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/helloworld2-1400.webp" />
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/helloworld2.png" />
 </p>
 
 
@@ -43,5 +43,5 @@ Open the file in a text editor, and you should see your output!
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/helloworld3-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/helloworld3.png">
 </p>
