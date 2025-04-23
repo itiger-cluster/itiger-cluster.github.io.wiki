@@ -18,7 +18,7 @@ Here's an example of how your bash script should look like:
 
 <div class="row mt-3">
     <div class="col-sm-4 mt-3 mt-md-0">
-        <img src="https://itiger-cluster.github.io/assets/img/bash_example-1400.webp">
+        <img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/bash_example.png">
     </div>
 </div>
 
