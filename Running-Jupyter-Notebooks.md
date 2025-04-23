@@ -12,14 +12,14 @@ Creating a virtual environment before running a jupyter-notebook instance is rec
 In the terminal, type `python -m venv [your desired directory].` The picture below shows an example directory you could try:
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/create_venv-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/create_venv.png">
 </p>
 
 Now, `cd` into your folder. You should see something like this:
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/inside_venv_folder-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/inside_venv_folder.png">
 </p>
 
 Now, we must install the required dependencies(in this case, jupyter). In the terminal, simply run `pip3 install jupyter` to install the required modules.
@@ -51,7 +51,7 @@ Once running, you should see a new .out file. Open it up, and you should see som
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/jupyter_notebook_runs-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/jupyter_notebook_runs.png">
 </p>
 
 ## Accessing your Jupyter Notebook
@@ -62,7 +62,7 @@ The most convenient way to view your instances is through connecting to the clus
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/x2go-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/x2go.png">
 </p>
 
 > Pro tip: Notice that the host name is **bigblue1.memphis.edu**, and not **bigblue.memphis.edu**? This is because we actually have two login nodes--and they are represented by the corresponding numbers *1* and *2*. If you wish to run both the virtual desktop session AND a terminal session at the same time, check for the last two digits after the @. If they say 01, make the host **bigblue2.memphis.edu**, and vice versa. This is **optional**, not required.
@@ -72,7 +72,7 @@ Now, continue by pressing OK.
 You should see something like this, where the box on the right represents the session you want to start. Click on it.
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/client2-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/client2.png">
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Now, enter in your credentials, and you should see a window open, looking like a
 </p>
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/folders-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/folders.png">
 </p>
 
 On the bottom bar, click on the browser option. There, a web browser should open. From there, paste the jupyter link the  `.out` file gave when we submitted that batch script. From there, you should be able to see your jupyter notebook running!
@@ -115,7 +115,7 @@ Once running, you should see a new .out file. Open it up, and you should see som
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/jupyter_notebook_runs-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/jupyter_notebook_runs.png">
 </p>
 
 ### Accessing your Jupyter Notebook
@@ -130,7 +130,7 @@ Once this occurs, you'll see that we've logged in to the `itiger01` node. This i
 
 
 <p align="center">
-<img src="https://itiger-cluster.github.io/assets/img/token_jupyter-1400.webp">
+<img src="https://raw.githubusercontent.com/itiger-cluster/itiger-cluster.github.io/refs/heads/master/assets/img/token_jupyter.png">
 </p>
 
 Find the `[JOBNAME].error` file in the directory where you started the jupyter notebook. Read the contents and you should see the sentence  "Or copy and paste one of these URLs:"--below them are two URLS. Everything after the token= is your token. Copy that string and paste it into the jupyter notebook tab in `localhost:8888`.
