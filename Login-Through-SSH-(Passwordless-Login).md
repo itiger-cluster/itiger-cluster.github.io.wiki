@@ -87,9 +87,14 @@ Now, to generate your public key, simply copy the text and paste it all into a t
 
 <h3><strong> Mac & Linux Users </strong></h3>
 
-The following step is rather simple--in your terminal, type in `ssh-copy-id -i /path/to/id_rsa.pub username@itiger.memphis.edu`
+The following step is rather simple--in your terminal, type in: 
 
-Replace `/path/to/id_rsa.pub` with the actual directory/directions to your public key. In addition, replace `username` with your username.
+```
+ssh-copy-id -i /path/to/id_rsa.pub username@itiger.memphis.edu
+```
+
+Replace `/path/to/id_rsa.pub` with the actual directory/directions to your public key if you are not following the default setting. 
+And don't forget to replace `username` with your username.
 
 <h3><strong>Windows Users </strong></h3>
 Now that you have copied your public key information, you can open up WinSCP and head to your home directory (should be the first directory you're in). We need to go into the .ssh folder of your home directory, which may be hidden--to find it, simply click on "Find Files" and, in the bar labeled "File Mask", put in "authorized_keys." Make sure you're in the right directory (highlighted). Click `Start`. You should see three files--an id_rsa file, an id_rsa.pub file, and an authorized_keys file. Click on the authorized keys file.
