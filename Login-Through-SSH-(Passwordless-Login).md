@@ -86,8 +86,9 @@ Now, to generate your public key, simply copy the text and paste it all into a t
 ## Transferring the Public Key to the HPC
 
 <h3><strong> Mac & Linux Users </strong></h3>
+
 The following step is rather simple--in your terminal, type in `ssh-copy-id -i /path/to/id_rsa.pub username@itiger.memphis.edu`
-<br/>
+
 Replace `/path/to/id_rsa.pub` with the actual directory/directions to your public key. In addition, replace `username` with your username.
 
 <h3><strong>Windows Users </strong></h3>
