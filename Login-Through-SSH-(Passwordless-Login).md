@@ -9,11 +9,24 @@ An SSH key is essentially a form of secure identification between a server and a
 ## Creating an SSH Key Pair
 
 <h3>Mac & Linux Users</h3>
-To create an SSH-key pair, open your terminal and input the command `ssh-keygen -b 4096 -t rsa`. The `-b 4096` stands for the bit-size, and the `rsa` specifies the type of key created. You'll be asked to input a passphrase--this is entirely optional, and you can just press enter to bypass this. 
+To create an SSH-key pair, open your terminal and input this command: 
 
-Your terminal will ask you which directory to put your key-pair in. It's best to leave it as default.
+```
+ssh-keygen -b 4096 -t rsa
+``` 
 
-Once you have finished the previous step, there should be two keys within the directory--one that has an ending of `.pub`--this is your public key. You will share this with the HPC. The other key is your private key--never share it to anyone or to any network. 
+The `-b 4096` stands for the bit-size, and the `rsa` specifies the type of key created. 
+You'll be asked to input a passphrase--this is entirely optional, and you can just press enter to bypass this.
+Your terminal will ask you which directory to put your key-pair in. It's best to leave it as default. 
+By default it creates two keys within the directory:
+
+* `~/.ssh/id_rsa` (private key — keep secret)
+
+* `~/.ssh/id_rsa.pub` (public key — copy to the HPC)
+
+If `~/.ssh/id_rsa` already exists, ssh-keygen will ask whether to overwrite it. Do not overwrite unless you intentionally want to replace the old key. You can simply use the old key and share the public key to iTiger Cluster, or you can create a new key by choose a new name, e.g.:
+`ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_hpc`
+
 
 <h3>Windows Users</h3>
 There are two ways of generating a key-pair--one is through the terminal, and the other is through PuTTY key generator, which should already be installed on your computer if you connect to the HPC with PuTTY.
