@@ -31,17 +31,24 @@ If `~/.ssh/id_rsa` already exists, ssh-keygen will ask whether to overwrite it. 
 <h3>Windows Users</h3>
 There are two ways of generating a key-pair--one is through the terminal, and the other is through PuTTY key generator, which should already be installed on your computer if you connect to the HPC with PuTTY.
 
-<h4><strong>Terminal</strong></h4>
+<h4><strong>Terminal (Recommended) </strong></h4>
 <br/>
 
 Open a Powershell terminal with administrator privileges. 
 In there, enter the instructions `ssh-keygen -t (key type of your choice)`. 
-Note that `ssh-keygen.exe` can generate keys with the DSA, RSA, ECDSA, or Ed25519 algorithms. If you leave the key type blank, the terminal automatically generates an RSA key.
+Note that `ssh-keygen.exe` can generate keys with the DSA, RSA, ECDSA, or Ed25519 algorithms. 
+If you leave the key type blank, the terminal automatically generates an RSA key.
 
-There, you should see an output like this:
+You can simply enter:
+
+```
+ssh-keygen -b 4096 -t rsa
+``` 
+
+Then, you should see an output like this:
 <br/>
 ```
-  Generating public/private (key type) key pair.
+  Generating public/private rsa key pair.
   Enter file in which to save the key (C:\Users\username\.ssh\id_rsa)
 ```
 
@@ -100,7 +107,21 @@ Replace `/path/to/id_rsa.pub` with the actual directory/directions to your publi
 And don't forget to replace `username` with your username.
 
 <h3><strong>Windows Users </strong></h3>
-Now that you have copied your public key information, you can open up WinSCP and head to your home directory (should be the first directory you're in). We need to go into the .ssh folder of your home directory, which may be hidden--to find it, simply click on "Find Files" and, in the bar labeled "File Mask", put in "authorized_keys." Make sure you're in the right directory (highlighted). Click `Start`. You should see three files--an id_rsa file, an id_rsa.pub file, and an authorized_keys file. Click on the authorized keys file.
+There are also two ways of copying the public key, one is through the terminal, and the other is through WinSCP.
+
+<h4><strong>Terminal </strong></h4>
+<br/>
+
+Simply enter this command in your terminal:
+
+```
+cat C:\Users\username/.ssh/id_rsa.pub | ssh um_username@itiger.memphis.edu "umask 077; test -d ~/.ssh || mkdir ~/.ssh ; cat >> ~/.ssh/authorized_keys"
+```
+This should create a `~/.ssh` directory to iTiger if doesn't have, and copy your public key to the authorized_keys under the `~/.ssh` directory.
+
+<h4><strong>WinSCP</strong></h4>
+<br/>
+If you have WinSCP installed on your PC, you can copy your public key information, open up WinSCP and head to your home directory (should be the first directory you're in). We need to go into the .ssh folder of your home directory, which may be hidden--to find it, simply click on "Find Files" and, in the bar labeled "File Mask", put in "authorized_keys." Make sure you're in the right directory (highlighted). Click `Start`. You should see three files--an id_rsa file, an id_rsa.pub file, and an authorized_keys file. Click on the authorized keys file.
 
 <br/>
 
