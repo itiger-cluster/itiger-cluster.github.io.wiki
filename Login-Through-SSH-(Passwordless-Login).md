@@ -33,7 +33,10 @@ There are two ways of generating a key-pair--one is through the terminal, and th
 
 <h4><strong>Terminal</strong></h4>
 <br/>
-Open a Powershell terminal with administrator privileges. In there, enter the instructions `ssh-keygen -t (key type of your choice)`. Note that `ssh-keygen.exe` can generate keys with the DSA, RSA, ECDSA, or Ed25519 algorithms. If you leave the key type blank, the terminal automatically generates an RSA key.
+
+Open a Powershell terminal with administrator privileges. 
+In there, enter the instructions `ssh-keygen -t (key type of your choice)`. 
+Note that `ssh-keygen.exe` can generate keys with the DSA, RSA, ECDSA, or Ed25519 algorithms. If you leave the key type blank, the terminal automatically generates an RSA key.
 
 There, you should see an output like this:
 <br/>
